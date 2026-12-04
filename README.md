@@ -12,6 +12,10 @@ the evaluation below.
 
 ## Project resources
 
+[![Watch the application demonstration](https://img.youtube.com/vi/s5Ylcdz59hQ/hqdefault.jpg)](https://youtu.be/s5Ylcdz59hQ)
+
+[Watch the application demonstration on YouTube](https://youtu.be/s5Ylcdz59hQ)
+
 - [Demonstration and local walkthrough](docs/demo.md)
 - [Contributing guide](CONTRIBUTING.md)
 - [Public development roadmap](ROADMAP.md)
