@@ -10,6 +10,12 @@ every engineering claim must be traceable to its source.
 Final project of TE-251 (ITA, 2026.2). The accompanying paper (IEEE format, in Portuguese) reports
 the evaluation below.
 
+## Project resources
+
+- [Demonstration and local walkthrough](docs/demo.md)
+- [Contributing guide](CONTRIBUTING.md)
+- [Public development roadmap](ROADMAP.md)
+
 ## How it works
 
 1. **Agentic RAG.** The model gets read-only tools (`buscar_trechos`, BM25 search over page
