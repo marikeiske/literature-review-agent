@@ -1,5 +1,7 @@
 # Demonstration guide
 
+[Watch the application demonstration on YouTube](https://youtu.be/s5Ylcdz59hQ)
+
 This is an illustrative walkthrough, not a recorded execution or measured benchmark.
 
 ## Run locally
